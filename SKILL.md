@@ -129,7 +129,9 @@ Do not send, post, close, resolve, merge, deploy, delete, unsubscribe.
 
 ## 领域模板速查
 
-详见 `templates/` 目录。模板列表：
+详见 `templates/` 目录。[完整文档: README.md](./README.md) | [中文版: README_CN.md](./README_CN.md)
+
+模板列表：
 - **性能优化**: p95 阈值 + baseline 记录 + benchmark 命令
 - **TypeScript strict 迁移**: tsconfig + typecheck + 小批量改错
 - **Flaky test 修复**: N 次连续通过 + 不得 skip/weaken
